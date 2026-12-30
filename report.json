@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-30T06:50:19+00:00",
+  "generatedAt": "2026-12-30T06:56:48+00:00",
   "upstream": "https://mylazily.github.io/ziyuanzhan/data/online.json",
-  "alive": 40,
-  "dropped": 39,
+  "alive": 68,
+  "dropped": 11,
   "deep": 15,
   "sources": [
+    {
+      "name": "暴风资源站",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzyapi.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.6,
+      "resources": 177874,
+      "apiMs": 419,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 HTTP 404"
+    },
     {
       "name": "无尽资源站",
       "url": "https://api.wujinapi.me/api.php/provide/vod",
@@ -12,10 +24,10 @@
       "origin": "ziyuanzhan",
       "rating": 4.5,
       "resources": 128605,
-      "apiMs": 1080,
-      "playOk": true,
-      "playMs": 826,
-      "playError": ""
+      "apiMs": 105,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 HTTP 403"
     },
     {
       "name": "最大资源站",
@@ -24,10 +36,10 @@
       "origin": "ziyuanzhan",
       "rating": 4.5,
       "resources": 127752,
-      "apiMs": 630,
-      "playOk": true,
-      "playMs": 734,
-      "playError": ""
+      "apiMs": 199,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 HTTP 403"
     },
     {
       "name": "牛牛资源",
@@ -36,10 +48,46 @@
       "origin": "ziyuanzhan",
       "rating": 4.5,
       "resources": 127754,
-      "apiMs": 2854,
+      "apiMs": 234,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 HTTP 403"
+    },
+    {
+      "name": "辣椒资源站",
+      "url": "https://apilj.com/api.php/provide/vod",
+      "detail": "https://apilj.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.5,
+      "resources": 236709,
+      "apiMs": 774,
       "playOk": true,
-      "playMs": 757,
+      "playMs": 560,
       "playError": ""
+    },
+    {
+      "name": "奶香香资源站",
+      "url": "https://naixxzy.com/api.php/provide/vod",
+      "detail": "https://naixxzy.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.5,
+      "resources": 187899,
+      "apiMs": 1061,
+      "playOk": true,
+      "playMs": 593,
+      "playError": ""
+    },
+    {
+      "name": "豪华资源站",
+      "url": "https://haohuazy.com/api.php/provide/vod",
+      "detail": "https://haohuazy.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.5,
+      "resources": 121378,
+      "apiMs": 580,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 RemoteDisconnected: Remote end closed connection without response"
     },
     {
       "name": "360资源站",
@@ -48,9 +96,9 @@
       "origin": "ziyuanzhan",
       "rating": 4.5,
       "resources": 78179,
-      "apiMs": 1017,
+      "apiMs": 864,
       "playOk": true,
-      "playMs": 4976,
+      "playMs": 1189,
       "playError": ""
     },
     {
@@ -60,9 +108,9 @@
       "origin": "ziyuanzhan",
       "rating": 4.5,
       "resources": 121696,
-      "apiMs": 2257,
+      "apiMs": 224,
       "playOk": true,
-      "playMs": 324,
+      "playMs": 1937,
       "playError": ""
     },
     {
@@ -72,10 +120,22 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 125745,
-      "apiMs": 1240,
-      "playOk": true,
-      "playMs": 792,
-      "playError": ""
+      "apiMs": 234,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 HTTP 403"
+    },
+    {
+      "name": "极速资源站",
+      "url": "https://jszyapi.com/api.php/provide/vod",
+      "detail": "https://jszyapi.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.4,
+      "resources": 120621,
+      "apiMs": 155,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 RemoteDisconnected: Remote end closed connection without response"
     },
     {
       "name": "天涯影视资源站",
@@ -84,9 +144,33 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 78817,
-      "apiMs": 12629,
+      "apiMs": 237,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "name": "索尼采集站",
+      "url": "https://suonizy.net/api.php/provide/vod",
+      "detail": "https://suonizy.net",
+      "origin": "ziyuanzhan",
+      "rating": 4.4,
+      "resources": 152328,
+      "apiMs": 259,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 HTTP 403"
+    },
+    {
+      "name": "樱花资源站",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "detail": "https://m3u8.apiyhzy.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.4,
+      "resources": 107175,
+      "apiMs": 514,
       "playOk": true,
-      "playMs": 1026,
+      "playMs": 226,
       "playError": ""
     },
     {
@@ -96,9 +180,21 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 137798,
-      "apiMs": 2942,
+      "apiMs": 133,
       "playOk": true,
-      "playMs": 1329,
+      "playMs": 476,
+      "playError": ""
+    },
+    {
+      "name": "非凡资源站",
+      "url": "https://ffzy5.tv/api.php/provide/vod",
+      "detail": "https://ffzy5.tv",
+      "origin": "ziyuanzhan",
+      "rating": 4.4,
+      "resources": 99948,
+      "apiMs": 1182,
+      "playOk": null,
+      "playMs": null,
       "playError": ""
     },
     {
@@ -108,10 +204,22 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 121214,
-      "apiMs": 1541,
-      "playOk": false,
+      "apiMs": 401,
+      "playOk": null,
       "playMs": null,
-      "playError": "TimeoutError: The read operation timed out"
+      "playError": ""
+    },
+    {
+      "name": "金鹰资源站",
+      "url": "https://jyzyapi.com/provide/vod",
+      "detail": "https://jyzyapi.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.4,
+      "resources": 122275,
+      "apiMs": 110,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
     },
     {
       "name": "爱奇艺资源站",
@@ -120,9 +228,9 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 73131,
-      "apiMs": 1524,
-      "playOk": true,
-      "playMs": 545,
+      "apiMs": 1326,
+      "playOk": null,
+      "playMs": null,
       "playError": ""
     },
     {
@@ -132,10 +240,22 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 122210,
-      "apiMs": 3737,
-      "playOk": false,
+      "apiMs": 736,
+      "playOk": null,
       "playMs": null,
-      "playError": "TimeoutError: The read operation timed out"
+      "playError": ""
+    },
+    {
+      "name": "鲨鱼资源站",
+      "url": "https://shayuapi.com/api.php/provide/vod",
+      "detail": "https://shayuapi.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.4,
+      "resources": 297151,
+      "apiMs": 903,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
     },
     {
       "name": "光速资源站",
@@ -144,10 +264,10 @@
       "origin": "ziyuanzhan",
       "rating": 4.3,
       "resources": 122292,
-      "apiMs": 2807,
-      "playOk": false,
+      "apiMs": 152,
+      "playOk": null,
       "playMs": null,
-      "playError": "TimeoutError: The read operation timed out"
+      "playError": ""
     },
     {
       "name": "155资源站",
@@ -156,10 +276,10 @@
       "origin": "ziyuanzhan",
       "rating": 4.3,
       "resources": 197144,
-      "apiMs": 2494,
-      "playOk": false,
+      "apiMs": 99,
+      "playOk": null,
       "playMs": null,
-      "playError": "URLError: <urlopen error _ssl.c:1015: The handshake operation timed out>"
+      "playError": ""
     },
     {
       "name": "茅台资源站",
@@ -168,9 +288,33 @@
       "origin": "ziyuanzhan",
       "rating": 4.3,
       "resources": 156060,
-      "apiMs": 4324,
-      "playOk": true,
-      "playMs": 945,
+      "apiMs": 1349,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "森林资源站",
+      "url": "https://slapibf.com/api.php/provide/vod",
+      "detail": "https://slapibf.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.3,
+      "resources": 270729,
+      "apiMs": 336,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "百度云资源站",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "detail": "https://api.apibdzy.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.3,
+      "resources": 50311,
+      "apiMs": 242,
+      "playOk": null,
+      "playMs": null,
       "playError": ""
     },
     {
@@ -180,9 +324,9 @@
       "origin": "ziyuanzhan",
       "rating": 4.2,
       "resources": 234365,
-      "apiMs": 1159,
-      "playOk": true,
-      "playMs": 849,
+      "apiMs": 192,
+      "playOk": null,
+      "playMs": null,
       "playError": ""
     },
     {
@@ -192,7 +336,19 @@
       "origin": "ziyuanzhan",
       "rating": 4.2,
       "resources": 224148,
-      "apiMs": 1139,
+      "apiMs": 261,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "乐播资源站",
+      "url": "https://lbapi9.com/api.php/provide/vod",
+      "detail": "https://lbapi9.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.2,
+      "resources": 345523,
+      "apiMs": 923,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -204,7 +360,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.2,
       "resources": 159865,
-      "apiMs": 1413,
+      "apiMs": 1072,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -216,7 +372,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.1,
       "resources": 13101,
-      "apiMs": 814,
+      "apiMs": 172,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -228,7 +384,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.1,
       "resources": 87078,
-      "apiMs": 1008,
+      "apiMs": 616,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -240,7 +396,19 @@
       "origin": "ziyuanzhan",
       "rating": 4.0,
       "resources": 48771,
-      "apiMs": 1539,
+      "apiMs": 321,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "爱坤资源站",
+      "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": "https://ikunzyapi.com",
+      "origin": "ziyuanzhan",
+      "rating": 4.0,
+      "resources": 68261,
+      "apiMs": 199,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -252,7 +420,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.0,
       "resources": 129933,
-      "apiMs": 1275,
+      "apiMs": 1018,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -261,10 +429,58 @@
       "name": "🎬暴风资源",
       "url": "https://bfzy2.tv/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 177874,
-      "apiMs": 4990,
+      "apiMs": 252,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "🎬量子资源",
+      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 170694,
+      "apiMs": 1349,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 170694,
+      "apiMs": 1212,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "量子資源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 170685,
+      "apiMs": 1031,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "茅台资源",
+      "url": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 156060,
+      "apiMs": 1127,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -273,10 +489,10 @@
       "name": "无尽资源",
       "url": "https://api.wujinapi.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 128605,
-      "apiMs": 936,
+      "apiMs": 77,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -285,10 +501,10 @@
       "name": "无尽资源②",
       "url": "https://api.wujinapi.cc/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 128605,
-      "apiMs": 12512,
+      "apiMs": 139,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -297,10 +513,10 @@
       "name": "无尽资源③",
       "url": "https://api.wujinapi.net/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 128605,
-      "apiMs": 16775,
+      "apiMs": 187,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -309,10 +525,10 @@
       "name": "最大资源",
       "url": "http://api.zuidapi.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 127750,
-      "apiMs": 1581,
+      "apiMs": 71,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -321,10 +537,22 @@
       "name": "闪电资源",
       "url": "https://sdzyapi.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 127646,
-      "apiMs": 1209,
+      "resources": 127647,
+      "apiMs": 261,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "🎬新浪资源",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "detail": "https://xinlangapi.com",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 122322,
+      "apiMs": 286,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -333,10 +561,22 @@
       "name": "光速资源(hls)",
       "url": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 122292,
-      "apiMs": 2706,
+      "apiMs": 121,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "金鹰点播",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 122275,
+      "apiMs": 42,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -345,10 +585,10 @@
       "name": "金鹰点播②",
       "url": "https://jinyingzy.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 122275,
-      "apiMs": 1290,
+      "apiMs": 223,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -357,10 +597,22 @@
       "name": "金鹰资源(hls)",
       "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 122260,
-      "apiMs": 442,
+      "apiMs": 71,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "🎬速播资源",
+      "url": "https://subocaiji.com/api.php/provide/vod",
+      "detail": "https://www.subozy.com",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 122210,
+      "apiMs": 561,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -369,10 +621,10 @@
       "name": "红牛资源(hls)",
       "url": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 121696,
-      "apiMs": 1057,
+      "apiMs": 107,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -381,10 +633,22 @@
       "name": "红牛资源③",
       "url": "https://www.hongniuzy3.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 121696,
-      "apiMs": 747,
+      "apiMs": 186,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "豪华资源",
+      "url": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 121378,
+      "apiMs": 601,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -393,10 +657,10 @@
       "name": "虎牙资源",
       "url": "https://www.huyaapi.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 121214,
-      "apiMs": 3173,
+      "apiMs": 180,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -405,10 +669,10 @@
       "name": "优质资源",
       "url": "https://api.yyzy-tv.vip/inc/apijson.php",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 113204,
-      "apiMs": 1436,
+      "apiMs": 585,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -417,10 +681,22 @@
       "name": "非凡资源",
       "url": "https://api.ffzyapi.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 99948,
-      "apiMs": 961,
+      "apiMs": 1382,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 94076,
+      "apiMs": 205,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -429,10 +705,46 @@
       "name": "魔都资源(c)",
       "url": "https://caiji.moduapi.cc/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 94072,
-      "apiMs": 2046,
+      "resources": 94076,
+      "apiMs": 199,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "🎬如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "detail": "https://www.ryzyw.com",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 93425,
+      "apiMs": 1739,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "🎬电影天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "detail": "http://caiji.dyttzyapi.com",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 85912,
+      "apiMs": 300,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "天涯资源",
+      "url": "https://tyyszy.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 78817,
+      "apiMs": 267,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -441,34 +753,34 @@
       "name": "360资源(镜像)",
       "url": "https://360zyzz.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 78064,
-      "apiMs": 912,
+      "resources": 78084,
+      "apiMs": 202,
       "playOk": null,
       "playMs": null,
       "playError": ""
     },
     {
-      "name": "母鸡资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "name": "U酷影视",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 34807,
-      "apiMs": 1939,
+      "resources": 62955,
+      "apiMs": 204,
       "playOk": null,
       "playMs": null,
       "playError": ""
     },
     {
-      "name": "母鸡资源(镜像)",
-      "url": "https://mujiziyuan01.com/api.php/provide/vod",
+      "name": "U酷",
+      "url": "https://api.ukuapi.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 34807,
-      "apiMs": 1932,
+      "resources": 62955,
+      "apiMs": 181,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -477,10 +789,34 @@
       "name": "母鸡资源(主站)",
       "url": "https://mujiziyuan.com/api.php/provide/vod",
       "detail": "",
-      "origin": "cdn.jsdelivr.net",
+      "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 34807,
-      "apiMs": 2211,
+      "apiMs": 1297,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "母鸡资源(镜像)",
+      "url": "https://mujiziyuan01.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 34807,
+      "apiMs": 1309,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "母鸡资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 34807,
+      "apiMs": 1361,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -488,59 +824,9 @@
   ],
   "droppedItems": [
     {
-      "name": "奶香香资源站",
-      "url": "https://naixxzy.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio"
-    },
-    {
-      "name": "细胞网资源站",
-      "url": "https://www.xxibaozyw.com/api.php/provide/vod",
-      "error": "响应不是 JSON"
-    },
-    {
-      "name": "鲨鱼资源站",
-      "url": "https://shayuapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio"
-    },
-    {
       "name": "豆瓣资源站",
       "url": "https://dbzy.tv/api.php/provide/vod",
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio"
-    },
-    {
-      "name": "辣椒资源站",
-      "url": "https://apilj.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "极速资源站",
-      "url": "https://jszyapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "暴风资源站",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "索尼采集站",
-      "url": "https://suonizy.net/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "樱花资源站",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "非凡资源站",
-      "url": "https://ffzy5.tv/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "爱坤资源站",
-      "url": "https://ikunzyapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio"
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "name": "艾旦资源站",
@@ -550,17 +836,32 @@
     {
       "name": "猫眼资源",
       "url": "https://api.maoyanapi.top/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "HTTP 500"
     },
     {
-      "name": "金鹰资源站",
-      "url": "https://jyzyapi.com/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
+      "name": "细胞网资源站",
+      "url": "https://www.xxibaozyw.com/api.php/provide/vod",
+      "error": "响应不是 JSON"
     },
     {
-      "name": "豪华资源站",
-      "url": "https://haohuazy.com/api.php/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
+      "name": "🎬豆瓣资源",
+      "url": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
+      "name": "🎬百度云zy",
+      "url": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🎬飘零资源",
+      "url": "https://p2100.net/api.php/provide/vod",
+      "error": "HTTP 403"
+    },
+    {
+      "name": "🎬旺旺资源",
+      "url": "https://api.wwzy.tv/api.php/provide/vod",
+      "error": "响应不是 JSON"
     },
     {
       "name": "魔都动漫",
@@ -568,119 +869,14 @@
       "error": "数据列表"
     },
     {
-      "name": "🎬豆瓣资源",
-      "url": "https://caiji.dbzy5.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio"
-    },
-    {
-      "name": "🎬卧龙资源",
-      "url": "https://wolongzyw.com/api.php/provide/vod",
-      "error": "响应不是 JSON"
-    },
-    {
-      "name": "乐播资源站",
-      "url": "https://lbapi9.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "🎬量子资源",
-      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio"
-    },
-    {
-      "name": "茅台资源",
-      "url": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "豪华资源",
-      "url": "https://hhzyapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error _ssl.c:1015: The handshake operation timed out>"
-    },
-    {
-      "name": "森林资源站",
-      "url": "https://slapibf.com/api.php/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "百度云资源站",
-      "url": "https://api.apibdzy.com/api.php/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "U酷影视",
-      "url": "https://api.ukuapi88.com/api.php/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "金鹰点播",
-      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "🎬百度云zy",
-      "url": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
-      "error": "HTTP 404"
-    },
-    {
-      "name": "天涯资源",
-      "url": "https://tyyszy.com/api.php/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
       "name": "麒麟资源",
       "url": "https://www.qlys.cc/api.php/provide/vod",
       "error": "HTTP 404"
     },
     {
-      "name": "🎬电影天堂",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "error": "TimeoutError: timed out"
-    },
-    {
-      "name": "魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "🎬新浪资源",
-      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "🎬旺旺资源",
-      "url": "https://api.wwzy.tv/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "🎬飘零资源",
-      "url": "https://p2100.net/api.php/provide/vod",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "🎬速播资源",
-      "url": "https://subocaiji.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "🎬如意资源",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "量子資源",
-      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "error": "TimeoutError: timed out"
-    },
-    {
-      "name": "U酷",
-      "url": "https://api.ukuapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "error": "URLError: <urlopen error timed out>"
+      "name": "🎬卧龙资源",
+      "url": "https://wolongzyw.com/api.php/provide/vod",
+      "error": "响应不是 JSON"
     }
   ]
 }
