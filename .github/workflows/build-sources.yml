@@ -1,0 +1,65 @@
+name: Build LibreTV sources
+
+# 每 6 小时自动重建订阅：
+#   1. 拉取上游监测数据 + 合并社区精选订阅
+#   2. L1 逐个探测采集接口，L2 抽样验证 m3u8 可播性
+#   3. 只把此刻存活的源写入 sources.json，并生成 report.html / report.json
+#   4. 提交回仓库（raw 与 jsDelivr 地址自动指向新结果）
+# 也可在 Actions 页面点 "Run workflow" 手动触发。
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "sources.json"
+      - "report.json"
+      - "report.html"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-sources
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 纯标准库，无第三方依赖
+      - name: Build subscription
+        run: python build_sources.py --deep 15 --timeout 8 --workers 16
+
+      - name: Show summary
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("report.json", encoding="utf-8"))
+          print(f"存活 {d['alive']} / 剔除 {d['dropped']} / 深测 {d['deep']}")
+          for it in d["sources"][:10]:
+              print(f"  {it['name'][:16]:18s} {it['apiMs']}ms play={it['playOk']}")
+          PY
+
+      - name: Commit results
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources.json report.json report.html README.md
+          if git diff --staged --quiet; then
+            echo "订阅无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: rebuild sources $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash origin main
+          git push
