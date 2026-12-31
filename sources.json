@@ -1,7 +1,7 @@
 {
   "name": "ppza2 · LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2026-12-30",
+  "snapshotDate": "2026-12-31",
   "generatedBy": "build_sources.py",
   "sources": [
     {
@@ -246,13 +246,13 @@
       "isAdult": false
     },
     {
-      "name": "无尽资源②",
-      "url": "https://api.wujinapi.cc/api.php/provide/vod",
+      "name": "无尽资源③",
+      "url": "https://api.wujinapi.net/api.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "无尽资源③",
-      "url": "https://api.wujinapi.net/api.php/provide/vod",
+      "name": "无尽资源②",
+      "url": "https://api.wujinapi.cc/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -277,13 +277,13 @@
       "isAdult": false
     },
     {
-      "name": "金鹰资源(hls)",
-      "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "name": "金鹰点播",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
       "isAdult": false
     },
     {
-      "name": "金鹰点播",
-      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "name": "金鹰资源(hls)",
+      "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
       "isAdult": false
     },
     {
