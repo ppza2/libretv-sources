@@ -246,13 +246,13 @@
       "isAdult": false
     },
     {
-      "name": "无尽资源②",
-      "url": "https://api.wujinapi.cc/api.php/provide/vod",
+      "name": "无尽资源③",
+      "url": "https://api.wujinapi.net/api.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "无尽资源③",
-      "url": "https://api.wujinapi.net/api.php/provide/vod",
+      "name": "无尽资源②",
+      "url": "https://api.wujinapi.cc/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -277,6 +277,11 @@
       "isAdult": false
     },
     {
+      "name": "金鹰点播②",
+      "url": "https://jinyingzy.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "金鹰点播",
       "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
       "isAdult": false
@@ -284,11 +289,6 @@
     {
       "name": "金鹰资源(hls)",
       "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
-      "isAdult": false
-    },
-    {
-      "name": "金鹰点播②",
-      "url": "https://jinyingzy.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -328,13 +328,13 @@
       "isAdult": false
     },
     {
-      "name": "魔都资源(c)",
-      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "name": "魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "name": "魔都资源(c)",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -370,8 +370,8 @@
       "isAdult": false
     },
     {
-      "name": "母鸡资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "name": "母鸡资源(镜像)",
+      "url": "https://mujiziyuan01.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -380,8 +380,8 @@
       "isAdult": false
     },
     {
-      "name": "母鸡资源(镜像)",
-      "url": "https://mujiziyuan01.com/api.php/provide/vod",
+      "name": "母鸡资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
       "isAdult": false
     }
   ],
