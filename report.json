@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T06:45:57+00:00",
+  "generatedAt": "2027-01-01T12:32:13+00:00",
   "upstream": "https://mylazily.github.io/ziyuanzhan/data/online.json",
-  "alive": 68,
-  "dropped": 11,
+  "alive": 66,
+  "dropped": 13,
   "deep": 15,
   "sources": [
     {
@@ -11,11 +11,11 @@
       "detail": "https://bfzyapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.6,
-      "resources": 178200,
-      "apiMs": 563,
-      "playOk": true,
-      "playMs": 521,
-      "playError": ""
+      "resources": 178209,
+      "apiMs": 476,
+      "playOk": false,
+      "playMs": null,
+      "playError": "m3u8 HTTP 404"
     },
     {
       "name": "无尽资源站",
@@ -23,8 +23,8 @@
       "detail": "https://api.wujinapi.me",
       "origin": "ziyuanzhan",
       "rating": 4.5,
-      "resources": 128593,
-      "apiMs": 211,
+      "resources": 128664,
+      "apiMs": 180,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 HTTP 403"
@@ -35,8 +35,8 @@
       "detail": "http://zuidazy.me",
       "origin": "ziyuanzhan",
       "rating": 4.5,
-      "resources": 127826,
-      "apiMs": 215,
+      "resources": 127843,
+      "apiMs": 267,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 HTTP 403"
@@ -47,8 +47,8 @@
       "detail": "https://api.niuniuzy.me",
       "origin": "ziyuanzhan",
       "rating": 4.5,
-      "resources": 127829,
-      "apiMs": 168,
+      "resources": 127846,
+      "apiMs": 314,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 HTTP 403"
@@ -59,10 +59,10 @@
       "detail": "https://apilj.com",
       "origin": "ziyuanzhan",
       "rating": 4.5,
-      "resources": 236859,
-      "apiMs": 918,
+      "resources": 236943,
+      "apiMs": 859,
       "playOk": true,
-      "playMs": 374,
+      "playMs": 478,
       "playError": ""
     },
     {
@@ -72,9 +72,9 @@
       "origin": "ziyuanzhan",
       "rating": 4.5,
       "resources": 188087,
-      "apiMs": 1343,
+      "apiMs": 1211,
       "playOk": true,
-      "playMs": 451,
+      "playMs": 381,
       "playError": ""
     },
     {
@@ -83,8 +83,8 @@
       "detail": "https://haohuazy.com",
       "origin": "ziyuanzhan",
       "rating": 4.5,
-      "resources": 121515,
-      "apiMs": 762,
+      "resources": 121554,
+      "apiMs": 735,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 RemoteDisconnected: Remote end closed connection without response"
@@ -95,10 +95,10 @@
       "detail": "https://360zy.com",
       "origin": "ziyuanzhan",
       "rating": 4.5,
-      "resources": 78376,
-      "apiMs": 938,
+      "resources": 78379,
+      "apiMs": 1305,
       "playOk": true,
-      "playMs": 786,
+      "playMs": 878,
       "playError": ""
     },
     {
@@ -107,10 +107,10 @@
       "detail": "http://hongniuzy2.com",
       "origin": "ziyuanzhan",
       "rating": 4.5,
-      "resources": 121836,
-      "apiMs": 282,
+      "resources": 121872,
+      "apiMs": 257,
       "playOk": true,
-      "playMs": 3700,
+      "playMs": 1645,
       "playError": ""
     },
     {
@@ -119,8 +119,8 @@
       "detail": "https://cj.yayazy.net",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 125822,
-      "apiMs": 304,
+      "resources": 125839,
+      "apiMs": 276,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 HTTP 403"
@@ -131,8 +131,8 @@
       "detail": "https://jszyapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 120758,
-      "apiMs": 92,
+      "resources": 120797,
+      "apiMs": 144,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 RemoteDisconnected: Remote end closed connection without response"
@@ -143,8 +143,8 @@
       "detail": "https://tyyszyapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 78867,
-      "apiMs": 267,
+      "resources": 78868,
+      "apiMs": 255,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 RemoteDisconnected: Remote end closed connection without response"
@@ -155,8 +155,8 @@
       "detail": "https://suonizy.net",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 152479,
-      "apiMs": 219,
+      "resources": 152530,
+      "apiMs": 284,
       "playOk": false,
       "playMs": null,
       "playError": "m3u8 HTTP 403"
@@ -168,9 +168,9 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 107276,
-      "apiMs": 362,
+      "apiMs": 445,
       "playOk": true,
-      "playMs": 486,
+      "playMs": 334,
       "playError": ""
     },
     {
@@ -180,9 +180,9 @@
       "origin": "ziyuanzhan",
       "rating": 4.4,
       "resources": 137928,
-      "apiMs": 183,
+      "apiMs": 147,
       "playOk": true,
-      "playMs": 582,
+      "playMs": 589,
       "playError": ""
     },
     {
@@ -191,8 +191,8 @@
       "detail": "https://ffzy5.tv",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 100001,
-      "apiMs": 288,
+      "resources": 100003,
+      "apiMs": 273,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -203,8 +203,8 @@
       "detail": "https://huyazy.net",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 121329,
-      "apiMs": 524,
+      "resources": 121386,
+      "apiMs": 353,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -215,8 +215,8 @@
       "detail": "https://jyzyapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 122393,
-      "apiMs": 190,
+      "resources": 122447,
+      "apiMs": 193,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -227,8 +227,8 @@
       "detail": "https://iqiyizyapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 73229,
-      "apiMs": 1803,
+      "resources": 73232,
+      "apiMs": 2729,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -239,8 +239,8 @@
       "detail": "https://subocj.com",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 122346,
-      "apiMs": 958,
+      "resources": 122386,
+      "apiMs": 922,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -251,8 +251,8 @@
       "detail": "https://shayuapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.4,
-      "resources": 297298,
-      "apiMs": 1067,
+      "resources": 297444,
+      "apiMs": 1021,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -263,8 +263,8 @@
       "detail": "https://api.guangsuapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.3,
-      "resources": 122429,
-      "apiMs": 174,
+      "resources": 122468,
+      "apiMs": 195,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -276,7 +276,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.3,
       "resources": 197312,
-      "apiMs": 349,
+      "apiMs": 88,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -287,8 +287,8 @@
       "detail": "https://mtzy5.com",
       "origin": "ziyuanzhan",
       "rating": 4.3,
-      "resources": 156158,
-      "apiMs": 1316,
+      "resources": 156195,
+      "apiMs": 1134,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -300,19 +300,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.3,
       "resources": 271032,
-      "apiMs": 421,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "百度云资源站",
-      "url": "https://api.apibdzy.com/api.php/provide/vod",
-      "detail": "https://api.apibdzy.com",
-      "origin": "ziyuanzhan",
-      "rating": 4.3,
-      "resources": 50346,
-      "apiMs": 312,
+      "apiMs": 384,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -324,7 +312,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.2,
       "resources": 234686,
-      "apiMs": 214,
+      "apiMs": 195,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -336,7 +324,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.2,
       "resources": 224324,
-      "apiMs": 701,
+      "apiMs": 587,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -347,8 +335,8 @@
       "detail": "https://lbapi9.com",
       "origin": "ziyuanzhan",
       "rating": 4.2,
-      "resources": 345670,
-      "apiMs": 966,
+      "resources": 345811,
+      "apiMs": 1008,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -359,8 +347,8 @@
       "detail": "https://thzy1.me",
       "origin": "ziyuanzhan",
       "rating": 4.2,
-      "resources": 160348,
-      "apiMs": 870,
+      "resources": 160373,
+      "apiMs": 944,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -372,19 +360,7 @@
       "origin": "ziyuanzhan",
       "rating": 4.1,
       "resources": 13101,
-      "apiMs": 218,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "小鸡资源站",
-      "url": "https://api.xiaojizy.live/provide/vod",
-      "detail": "https://api.xiaojizy.live",
-      "origin": "ziyuanzhan",
-      "rating": 4.1,
-      "resources": 87130,
-      "apiMs": 548,
+      "apiMs": 184,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -395,8 +371,8 @@
       "detail": "https://api.ddapi.cc",
       "origin": "ziyuanzhan",
       "rating": 4.0,
-      "resources": 48808,
-      "apiMs": 397,
+      "resources": 48822,
+      "apiMs": 411,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -407,8 +383,8 @@
       "detail": "https://ikunzyapi.com",
       "origin": "ziyuanzhan",
       "rating": 4.0,
-      "resources": 68308,
-      "apiMs": 184,
+      "resources": 68313,
+      "apiMs": 216,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -419,8 +395,8 @@
       "detail": "https://fqzy.me",
       "origin": "ziyuanzhan",
       "rating": 4.0,
-      "resources": 129721,
-      "apiMs": 812,
+      "resources": 129746,
+      "apiMs": 950,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -431,20 +407,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 178200,
-      "apiMs": 317,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "",
-      "origin": "raw.githubusercontent.com",
-      "rating": 0.0,
-      "resources": 170867,
-      "apiMs": 849,
+      "resources": 178209,
+      "apiMs": 526,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -455,8 +419,20 @@
       "detail": "https://cj.lzcaiji.com",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 170867,
-      "apiMs": 1195,
+      "resources": 170927,
+      "apiMs": 1053,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 170927,
+      "apiMs": 927,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -467,8 +443,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 170858,
-      "apiMs": 688,
+      "resources": 170918,
+      "apiMs": 794,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -479,8 +455,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 156158,
-      "apiMs": 938,
+      "resources": 156195,
+      "apiMs": 1065,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -491,20 +467,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 128593,
-      "apiMs": 265,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "无尽资源③",
-      "url": "https://api.wujinapi.net/api.php/provide/vod",
-      "detail": "",
-      "origin": "raw.githubusercontent.com",
-      "rating": 0.0,
-      "resources": 128593,
-      "apiMs": 238,
+      "resources": 128664,
+      "apiMs": 248,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -515,8 +479,20 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 128593,
-      "apiMs": 256,
+      "resources": 128664,
+      "apiMs": 247,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "无尽资源③",
+      "url": "https://api.wujinapi.net/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 128664,
+      "apiMs": 252,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -527,8 +503,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 127826,
-      "apiMs": 250,
+      "resources": 127843,
+      "apiMs": 301,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -539,8 +515,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 127688,
-      "apiMs": 280,
+      "resources": 127716,
+      "apiMs": 337,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -551,8 +527,8 @@
       "detail": "https://xinlangapi.com",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 122462,
-      "apiMs": 218,
+      "resources": 122498,
+      "apiMs": 139,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -563,32 +539,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 122432,
+      "resources": 122468,
       "apiMs": 151,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "金鹰点播②",
-      "url": "https://jinyingzy.com/api.php/provide/vod",
-      "detail": "",
-      "origin": "raw.githubusercontent.com",
-      "rating": 0.0,
-      "resources": 122415,
-      "apiMs": 318,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "金鹰点播",
-      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "detail": "",
-      "origin": "raw.githubusercontent.com",
-      "rating": 0.0,
-      "resources": 122404,
-      "apiMs": 49,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -599,8 +551,32 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 122396,
-      "apiMs": 127,
+      "resources": 122451,
+      "apiMs": 120,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "金鹰点播",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 122451,
+      "apiMs": 133,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "金鹰点播②",
+      "url": "https://jinyingzy.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 122451,
+      "apiMs": 319,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -611,8 +587,8 @@
       "detail": "https://www.subozy.com",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 122346,
-      "apiMs": 464,
+      "resources": 122386,
+      "apiMs": 684,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -623,8 +599,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 121836,
-      "apiMs": 296,
+      "resources": 121872,
+      "apiMs": 227,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -635,8 +611,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 121836,
-      "apiMs": 280,
+      "resources": 121872,
+      "apiMs": 217,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -647,8 +623,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 121515,
-      "apiMs": 314,
+      "resources": 121554,
+      "apiMs": 286,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -659,8 +635,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 121329,
-      "apiMs": 203,
+      "resources": 121386,
+      "apiMs": 193,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -671,8 +647,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 113406,
-      "apiMs": 691,
+      "resources": 113418,
+      "apiMs": 472,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -683,20 +659,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 100001,
-      "apiMs": 1167,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "detail": "",
-      "origin": "raw.githubusercontent.com",
-      "rating": 0.0,
-      "resources": 94170,
-      "apiMs": 481,
+      "resources": 100003,
+      "apiMs": 1038,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -707,8 +671,20 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 94170,
-      "apiMs": 481,
+      "resources": 94174,
+      "apiMs": 473,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 94174,
+      "apiMs": 478,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -719,8 +695,8 @@
       "detail": "https://www.ryzyw.com",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 93488,
-      "apiMs": 1628,
+      "resources": 93530,
+      "apiMs": 1518,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -731,8 +707,8 @@
       "detail": "http://caiji.dyttzyapi.com",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 85954,
-      "apiMs": 597,
+      "resources": 85962,
+      "apiMs": 295,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -743,8 +719,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 78867,
-      "apiMs": 262,
+      "resources": 78868,
+      "apiMs": 249,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -755,8 +731,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 78274,
-      "apiMs": 258,
+      "resources": 78277,
+      "apiMs": 359,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -767,8 +743,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 63053,
-      "apiMs": 373,
+      "resources": 63084,
+      "apiMs": 353,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -779,20 +755,8 @@
       "detail": "",
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
-      "resources": 63053,
-      "apiMs": 193,
-      "playOk": null,
-      "playMs": null,
-      "playError": ""
-    },
-    {
-      "name": "母鸡资源(镜像)",
-      "url": "https://mujiziyuan01.com/api.php/provide/vod",
-      "detail": "",
-      "origin": "raw.githubusercontent.com",
-      "rating": 0.0,
-      "resources": 34807,
-      "apiMs": 2069,
+      "resources": 63084,
+      "apiMs": 223,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -804,7 +768,7 @@
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 34807,
-      "apiMs": 2087,
+      "apiMs": 1627,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -816,7 +780,19 @@
       "origin": "raw.githubusercontent.com",
       "rating": 0.0,
       "resources": 34807,
-      "apiMs": 2298,
+      "apiMs": 1913,
+      "playOk": null,
+      "playMs": null,
+      "playError": ""
+    },
+    {
+      "name": "母鸡资源(镜像)",
+      "url": "https://mujiziyuan01.com/api.php/provide/vod",
+      "detail": "",
+      "origin": "raw.githubusercontent.com",
+      "rating": 0.0,
+      "resources": 34807,
+      "apiMs": 1919,
       "playOk": null,
       "playMs": null,
       "playError": ""
@@ -832,6 +808,11 @@
       "name": "艾旦资源站",
       "url": "https://lovedan.net/api.php/provide/vod",
       "error": "HTTP 403"
+    },
+    {
+      "name": "小鸡资源站",
+      "url": "https://api.xiaojizy.live/provide/vod",
+      "error": "数据列表"
     },
     {
       "name": "细胞网资源站",
@@ -859,13 +840,13 @@
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "name": "🎬卧龙资源",
-      "url": "https://wolongzyw.com/api.php/provide/vod",
+      "name": "🎬旺旺资源",
+      "url": "https://api.wwzy.tv/api.php/provide/vod",
       "error": "响应不是 JSON"
     },
     {
-      "name": "🎬旺旺资源",
-      "url": "https://api.wwzy.tv/api.php/provide/vod",
+      "name": "🎬卧龙资源",
+      "url": "https://wolongzyw.com/api.php/provide/vod",
       "error": "响应不是 JSON"
     },
     {
@@ -877,6 +858,11 @@
       "name": "麒麟资源",
       "url": "https://www.qlys.cc/api.php/provide/vod",
       "error": "HTTP 404"
+    },
+    {
+      "name": "百度云资源站",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "error": "TimeoutError: The read operation timed out"
     }
   ]
 }
