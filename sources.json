@@ -1,7 +1,7 @@
 {
   "name": "ppza2 · LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2027-01-01",
+  "snapshotDate": "2027-01-02",
   "generatedBy": "build_sources.py",
   "sources": [
     {
@@ -226,15 +226,15 @@
       "isAdult": false
     },
     {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "🎬量子资源",
       "url": "https://cj.lzcaiji.com/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://cj.lzcaiji.com"
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "isAdult": false
     },
     {
       "name": "量子資源",
@@ -283,6 +283,11 @@
       "isAdult": false
     },
     {
+      "name": "金鹰点播",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "isAdult": false
+    },
+    {
       "name": "金鹰资源(hls)",
       "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
       "isAdult": false
@@ -290,11 +295,6 @@
     {
       "name": "金鹰点播②",
       "url": "https://jinyingzy.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "金鹰点播",
-      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
       "isAdult": false
     },
     {
